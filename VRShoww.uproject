@@ -12,10 +12,6 @@
 			]
 		},
 		{
-			"Name": "OculusAudio",
-			"Enabled": true
-		},
-		{
 			"Name": "OpenXR",
 			"Enabled": true,
 			"SupportedTargetPlatforms": [
